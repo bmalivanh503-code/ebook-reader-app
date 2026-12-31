@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "notes": "Finds books with an apostrophe in the title, such as Alice's Adventures in Wonderland, and shows how each site is doing.",
-  "file": "ebook-gateway-2.1.0.exe",
-  "sha256": "57be407f17c2a6ad81c332d463e9cc26baa94631d96d45c560b64b1af73bc6ff",
-  "signature": "UvCvtMz3DR6w+psYN/h1Ha22wpbXy15r6zJjTX/XLb56hqsaDSU2gTWVMd1RUffAqkNIe1fGDfXC6DQUc2etxdqtcfKIDR++DsnTQpXv76n72USucIMaKVTfYKocNW2cutUBzjPs9Q/2bmJ3HZNEMVLgqKM59ee7ANGMZtJSb6BplWngO14tlU2n1VyCihoL3snZibPzJXOJPNDrX5auhp5R+EhYotBCmJsJaQE7g+AmFWXzJMa+pSFVitkTkR533odQXRgNtuTMMBE4vU2ZQBJ9oKMv0FADGXk7eBHcIGMQm4tzp7LEwnZfYNoaTBsm3+wf1tON/DDVNlMe2xummQ=="
+  "version": "2.1.1",
+  "notes": "The settings page is sorted into Books, Links, Settings and Log.",
+  "file": "ebook-gateway-2.1.1.exe",
+  "sha256": "1bfb4145c3ce1e12bd8637b781415dbe60bfc1cd37b317813a9b2f5ab96a256e",
+  "signature": "UygCWEzrgkhJ/D1y5gSGWLTo7GP1FCJknWUYB9c95pp9PdMlKHtssEsW0RAhTdE0otbsi0x5Au5zk9J7nZubhtTd5Op4GAqBugohy5lUjYiKgPqXPVJXxzEC/Scqp7sxIJDnGvZUGG5lqklg8zknPHlbyTa2C0mDNDXAZelUf2kDBaxK7u4ognfg6mrLBctUe7f9Cgqi93FvSz1L3iA1fuxQuHPQOhiEvfk8k8XoMXJR2NdaeCEjq4Caj7uaXlm9nkIOhHXBJUGmBRPm6jMMWLFvV2Qyfr+pv4+LvTpoaIVrLpoRuZFW7AJjCGaaDInqDSfQ1jN/b+odMxCucQ/L7w=="
 }
