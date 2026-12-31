@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "version": "1.5",
-  "notes": "Pick up where you left off on any device, and look up any book.",
-  "file": "ebook-reader-1.5.apk",
-  "size": 9619142,
-  "sha256": "60176d7ff5555e3af0be9a9a3939dc2886bbde67c06e0ca41616d8363e0a3529"
+  "versionCode": 7,
+  "version": "1.6",
+  "notes": "A simpler bookshelf, one page to search and add books, covers, and a settings page. Hold a book to remove it.",
+  "file": "ebook-reader-1.6.apk",
+  "size": 9621854,
+  "sha256": "20263c627f94ed29ee60fa8362d9ce8d209916c0a06c2a8bd98fa12a3faaf283"
 }
