@@ -1,0 +1,7 @@
+{
+  "version": "1.8.0",
+  "notes": "The gateway can now update itself, and finds copies faster.",
+  "file": "ebook-gateway-1.8.0.exe",
+  "sha256": "3106a7bb063f530437ddc46201f7d5e3f933ddc4695a2576bce3a7efec296be0",
+  "signature": "FQ30cxdcucqXFM+ZqkMOpQ3C4OL4C+IHhXIULOm2ExWx3XecO39WPVENrqZDeauIapQgG3YS9GItZg0qGRWr8XYWwBTkpLjtrfagODvKn1PIqDgLWFX9hQBidagVcpAOpr/+MGh8c1Npl/0uIuchkdBKVfOsVTYgBjHNUnJ6RMqm+VCFhj2CdIsU0U2x+hHEW3JgHr0Zrje8dJk8Gdpfjc3hRDN6oA+vmzPGjkGj9a4L5zD3sa8ySBKwM71bekahsO5wdM7LkIz9W05aStE1sIfZGpfkj6hvTWREHkeEvq8jg1lxJggCg3RZ5p7MRXoIRFN6QNZspmkNNdo59UYDGw=="
+}

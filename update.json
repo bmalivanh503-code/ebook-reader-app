@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "version": "1.7",
-  "notes": "Tap a book in the search to open its page, with its cover and every copy.",
-  "file": "ebook-reader-1.7.apk",
-  "size": 9622370,
-  "sha256": "f97809201c04d78483fea6b6384e870db1c50819f5b9fafed43cddd6f52f3171"
+  "versionCode": 9,
+  "version": "1.8",
+  "notes": "Plainer wording while it looks for copies of a book.",
+  "file": "ebook-reader-1.8.apk",
+  "size": 9622374,
+  "sha256": "d3dce1ad502b78d998c5ad3d849fbcff18635ce765cab4a9a1047338e4d0b58a"
 }
