@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
-  "notes": "Series and suggestions for the app, and a log of the last five days.",
-  "file": "ebook-gateway-1.9.0.exe",
-  "sha256": "425b71bcb4f1a5b0e5668944d38e1d63dd9ea0bfd195f118080ef015edf88507",
-  "signature": "CZsCbNcEeHjM7alLqAqRZWazai2JcG987KbobeYmfbLIp1QNyAT19O4qJpybjDaBTQZCwDCXVvgSrPSDXnvATlD9KqDCRP5A2EfDWJc/IzFNYiuyPtx6bXoBiavFK4hbIYSfdIDH3CqG3MxT2MTfH+IXsU0kTZBWzFg2KRNqCmjKihzoRxyIYDNTq9OXZKbGcbieUB+DJYSPiCAWGDWBus8yd4aPA/afek3g3lsoppESeWrUvCO83IMF7bzhPyULElwpopHstc4bmwoOxWo1uEp4QOhFxcjBIdMdrbbKxxE7p3r/H45baJmjgHg3rBQKrzb1mNl9/ggpSAr+OBF+FA=="
+  "version": "2.1.0",
+  "notes": "Finds books with an apostrophe in the title, such as Alice's Adventures in Wonderland, and shows how each site is doing.",
+  "file": "ebook-gateway-2.1.0.exe",
+  "sha256": "57be407f17c2a6ad81c332d463e9cc26baa94631d96d45c560b64b1af73bc6ff",
+  "signature": "UvCvtMz3DR6w+psYN/h1Ha22wpbXy15r6zJjTX/XLb56hqsaDSU2gTWVMd1RUffAqkNIe1fGDfXC6DQUc2etxdqtcfKIDR++DsnTQpXv76n72USucIMaKVTfYKocNW2cutUBzjPs9Q/2bmJ3HZNEMVLgqKM59ee7ANGMZtJSb6BplWngO14tlU2n1VyCihoL3snZibPzJXOJPNDrX5auhp5R+EhYotBCmJsJaQE7g+AmFWXzJMa+pSFVitkTkR533odQXRgNtuTMMBE4vU2ZQBJ9oKMv0FADGXk7eBHcIGMQm4tzp7LEwnZfYNoaTBsm3+wf1tON/DDVNlMe2xummQ=="
 }

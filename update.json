@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "version": "2.0",
-  "notes": "Books of a series are kept together in order, finishing one offers the next, and Add books suggests what to read.",
-  "file": "ebook-reader-2.0.apk",
-  "size": 9651238,
-  "sha256": "5cfbe0c7f3f365955cfdd8c6bf201852548e99b3b500e64875ff6f2b78dd5d06"
+  "versionCode": 12,
+  "version": "2.1",
+  "notes": "Books you already have say Added, your server's books show covers, and a search shows how each site is doing.",
+  "file": "ebook-reader-2.1.apk",
+  "size": 9651938,
+  "sha256": "2f6a824ca665d33fe875ed267fabdba7714bf6220f2e98995a2a18c4e63dfada"
 }
