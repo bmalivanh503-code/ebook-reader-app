@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "version": "1.6",
-  "notes": "A simpler bookshelf, one page to search and add books, covers, and a settings page. Hold a book to remove it.",
-  "file": "ebook-reader-1.6.apk",
-  "size": 9621854,
-  "sha256": "20263c627f94ed29ee60fa8362d9ce8d209916c0a06c2a8bd98fa12a3faaf283"
+  "versionCode": 8,
+  "version": "1.7",
+  "notes": "Tap a book in the search to open its page, with its cover and every copy.",
+  "file": "ebook-reader-1.7.apk",
+  "size": 9622370,
+  "sha256": "f97809201c04d78483fea6b6384e870db1c50819f5b9fafed43cddd6f52f3171"
 }
