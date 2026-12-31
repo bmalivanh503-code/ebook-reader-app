@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "version": "1.9",
-  "notes": "Settings now shows which version your gateway is, and when a newer one is ready.",
-  "file": "ebook-reader-1.9.apk",
-  "size": 9622474,
-  "sha256": "583c5411d9eb0e6e75133e4672f3c6750f9737d0289e271ff1aa33152b065f3f"
+  "versionCode": 11,
+  "version": "2.0",
+  "notes": "Books of a series are kept together in order, finishing one offers the next, and Add books suggests what to read.",
+  "file": "ebook-reader-2.0.apk",
+  "size": 9651238,
+  "sha256": "5cfbe0c7f3f365955cfdd8c6bf201852548e99b3b500e64875ff6f2b78dd5d06"
 }

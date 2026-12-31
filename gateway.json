@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "notes": "Tells the app which version it is.",
-  "file": "ebook-gateway-1.8.1.exe",
-  "sha256": "d7efaf29a6012c00370888e535b34761082ebda7b83d1c083d2eeb574a240c73",
-  "signature": "Vj0dwdZHoKtdM5lbG7mD14toiQqOJAwksUO1mBjKMgK6yAYOG1w5NAEZvZn5VM+K4i0FXhZUXZNhvSht4OiemC3VniCs6R1lR2Pedm8+/uQkjadPnWpxPgb2m99DgnWYwVXuhwIdE7N35bGLOP2tG0FXUfS8HRR/gSBgrp7pCWrslyvZFTjIxNchpFqB87n+zmP9TORSCw9jDw4ioaYvZcFQNPFNENgk+vmAAee5ThhOkUr+koB5UGJW2+jMJ39/z35kP00llxYx3sh0RbPA4/inhVSZrSnJo7UnahjxmGz5PNZ1XfNShnbMDwR4HJobH7HdYDUvH9cCLGv14MjlSQ=="
+  "version": "1.9.0",
+  "notes": "Series and suggestions for the app, and a log of the last five days.",
+  "file": "ebook-gateway-1.9.0.exe",
+  "sha256": "425b71bcb4f1a5b0e5668944d38e1d63dd9ea0bfd195f118080ef015edf88507",
+  "signature": "CZsCbNcEeHjM7alLqAqRZWazai2JcG987KbobeYmfbLIp1QNyAT19O4qJpybjDaBTQZCwDCXVvgSrPSDXnvATlD9KqDCRP5A2EfDWJc/IzFNYiuyPtx6bXoBiavFK4hbIYSfdIDH3CqG3MxT2MTfH+IXsU0kTZBWzFg2KRNqCmjKihzoRxyIYDNTq9OXZKbGcbieUB+DJYSPiCAWGDWBus8yd4aPA/afek3g3lsoppESeWrUvCO83IMF7bzhPyULElwpopHstc4bmwoOxWo1uEp4QOhFxcjBIdMdrbbKxxE7p3r/H45baJmjgHg3rBQKrzb1mNl9/ggpSAr+OBF+FA=="
 }
