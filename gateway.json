@@ -1,7 +1,7 @@
 {
-  "version": "2.1.1",
-  "notes": "The settings page is sorted into Books, Links, Settings and Log.",
-  "file": "ebook-gateway-2.1.1.exe",
-  "sha256": "1bfb4145c3ce1e12bd8637b781415dbe60bfc1cd37b317813a9b2f5ab96a256e",
-  "signature": "UygCWEzrgkhJ/D1y5gSGWLTo7GP1FCJknWUYB9c95pp9PdMlKHtssEsW0RAhTdE0otbsi0x5Au5zk9J7nZubhtTd5Op4GAqBugohy5lUjYiKgPqXPVJXxzEC/Scqp7sxIJDnGvZUGG5lqklg8zknPHlbyTa2C0mDNDXAZelUf2kDBaxK7u4ognfg6mrLBctUe7f9Cgqi93FvSz1L3iA1fuxQuHPQOhiEvfk8k8XoMXJR2NdaeCEjq4Caj7uaXlm9nkIOhHXBJUGmBRPm6jMMWLFvV2Qyfr+pv4+LvTpoaIVrLpoRuZFW7AJjCGaaDInqDSfQ1jN/b+odMxCucQ/L7w=="
+  "version": "2.2.0",
+  "notes": "Searches Internet Archive directly, for more free copies sooner, and says why when there are none.",
+  "file": "ebook-gateway-2.2.0.exe",
+  "sha256": "768ae172f71ab3f0354b85d5e08935c845e92829c985caf1e4ba892ed8bb575c",
+  "signature": "CzOs0rQlhOjc4kDP2ZeT8ormtWANz+gb/DjEOCICbk5Fr33gG2EcyCMYsNm5NxNHLWtTAkRX8768J/ZDF5IXkmIFmegAoLTA0ru1sDyIMEY9I2W972IMbdYvXXwSDfUayThILLLD9oZtBj8bLOR3DD6HOAROEOKgMfxgRCkLpfW0BJvY46uilo6kndmswBcGN+OAwFjsS0CxmKSIMhEF+OBkMKdbjpW8P4txqgu8StNH1onKosYWlnRkjCrY3V8nv1EeHTFwHtkCygUoWAY5Y2SmCAuK/WIDOn5bE8lFCQLsAzEOrMNUwg6uoSuwpxKPZbEZXa94lWVg4wbIurG0IQ=="
 }
