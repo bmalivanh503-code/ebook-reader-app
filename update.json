@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "version": "2.1",
-  "notes": "Books you already have say Added, your server's books show covers, and a search shows how each site is doing.",
-  "file": "ebook-reader-2.1.apk",
-  "size": 9651938,
-  "sha256": "2f6a824ca665d33fe875ed267fabdba7714bf6220f2e98995a2a18c4e63dfada"
+  "versionCode": 13,
+  "version": "2.2",
+  "notes": "Connects with a link copied from a browser, and shows when it's connecting.",
+  "file": "ebook-reader-2.2.apk",
+  "size": 9651982,
+  "sha256": "c8b1fed695e3e21a74d8b6970264f5432c251257b2f55b3ddbeaaea5037c6d1c"
 }
