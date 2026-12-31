@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "version": "1.8",
-  "notes": "Plainer wording while it looks for copies of a book.",
-  "file": "ebook-reader-1.8.apk",
-  "size": 9622374,
-  "sha256": "d3dce1ad502b78d998c5ad3d849fbcff18635ce765cab4a9a1047338e4d0b58a"
+  "versionCode": 10,
+  "version": "1.9",
+  "notes": "Settings now shows which version your gateway is, and when a newer one is ready.",
+  "file": "ebook-reader-1.9.apk",
+  "size": 9622474,
+  "sha256": "583c5411d9eb0e6e75133e4672f3c6750f9737d0289e271ff1aa33152b065f3f"
 }
