@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
-  "notes": "Searches Internet Archive directly, for more free copies sooner, and says why when there are none.",
-  "file": "ebook-gateway-2.2.0.exe",
-  "sha256": "768ae172f71ab3f0354b85d5e08935c845e92829c985caf1e4ba892ed8bb575c",
-  "signature": "CzOs0rQlhOjc4kDP2ZeT8ormtWANz+gb/DjEOCICbk5Fr33gG2EcyCMYsNm5NxNHLWtTAkRX8768J/ZDF5IXkmIFmegAoLTA0ru1sDyIMEY9I2W972IMbdYvXXwSDfUayThILLLD9oZtBj8bLOR3DD6HOAROEOKgMfxgRCkLpfW0BJvY46uilo6kndmswBcGN+OAwFjsS0CxmKSIMhEF+OBkMKdbjpW8P4txqgu8StNH1onKosYWlnRkjCrY3V8nv1EeHTFwHtkCygUoWAY5Y2SmCAuK/WIDOn5bE8lFCQLsAzEOrMNUwg6uoSuwpxKPZbEZXa94lWVg4wbIurG0IQ=="
+  "version": "2.3.0",
+  "notes": "Options you can change yourself, under Settings or in a file. Searches Internet Archive directly, for more free copies sooner.",
+  "file": "ebook-gateway-2.3.0.exe",
+  "sha256": "d4a545f3bae23b7f49717e70812bab14dc786f755122139fab117bb7bbc8dfc7",
+  "signature": "oMIZ9ob+DAbtm19wjb1hEXu2jIpCRLt4mTJXhBXi2aDod3DXYcv+9IGSCfbsZNEaJxGmzPl9KxeiDVGZCIUReuHd8p9ttt61gM1MT1grAxGRdTDgvb3UQaA0DUmdU7ROt+6SzQD6ikdQxw/6iATes8efMJBorvR1rsTxuMgTj7lrzS3jfjndhhibsGAE5WnDxp13rEnA0YCShR7JL4wz6HuqGLULB7EPPz7spLptXhNrYSP5Z0bnVWeCIaoLF3YETXMfNx3gXGmitQ9PIWbl+S+o2t3BfvsjgX39UW/O+9y0drqf+cpGoOV2z8NRKb9ryQFokTjoG0ia44kPcQxnYg=="
 }
