@@ -1,7 +1,7 @@
 {
-  "version": "2.9.0",
-  "notes": "Shows newer books that the Internet Archive leaves open, says when it only lends one, and finds more of its files.",
-  "file": "ebook-gateway-2.9.0.exe",
-  "sha256": "a0f02855859cb733f1918b34eacbb661acf2266f528518dc068b8a7797551ff4",
-  "signature": "VNZ78HbA9ALTsgtv1hJQ+3xWxkcR3gbIECvFBvaOxvWYC5gbecwyOsY6KaE9y2UDvHXql98iYQ2F0Mr2wxvVwaOBrOUcvxeE5U4RhGyv9fq4/SQcsUB+4s5zY/QhRZpJGX/tomSnbb9j1zaPb0eyeKvWw5vsAAU26corGcGYv3hbL3xqYsDCjGEVXzMm5fQwwDOWH/1MAlgq4E5ZUQBHHjM+jS4NO3kdan6N8mEL2CUuIKxGkdvi2pTTDoMAX1RZ8X4KDGhAoT7T5SRaZnA9S6y/ham2GyxUov4oNj+EiLkGl5rRwCimfrAv7fZQpVHsC+VZKD7GDXejl33m1T62zA=="
+  "version": "2.10.0",
+  "notes": "Passes open Internet Archive books straight to the app for its new Read now button.",
+  "file": "ebook-gateway-2.10.0.exe",
+  "sha256": "0ebb8044ba1156503c5fd6df5130d6aa8a0ff5004106768198d58aedaee41590",
+  "signature": "jxY8LtYeac4VA2s5XvbTNZILdZU9+WBnCCZJO5ZivcyyaCQFnXezbYNvpIcqzSVPwjCLV/0dSctxjTpHHaHF3ykN5pye5VGIM4wgyh1HLdSr0kp/nIfeN3ji67aHWhfeFWvHIeMp3pXuRw9HPE4n3qbn3QjlxP8dFDB220T9kje8zwOhyDhSKxLNh/PEfghAsQhQdg894/RXocWxvtUR30ibcvf7Ub6kir6KNZyK6wxoWg1JyA8zaaBuf4V/7wQ5Q9R9BGe40W3r/qmEWOtIt29Vcb9kkMIaSVY+9wkNiR9pbxHsVk7Ylmqi7tuDIbWxC0c+ym2kd1qkW26GExeHxw=="
 }

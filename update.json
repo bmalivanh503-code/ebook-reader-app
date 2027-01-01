@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "version": "3.2",
-  "notes": "See everything the Internet Archive has on a book, from the book's page.",
-  "file": "ebook-reader-3.2.apk",
-  "size": 9850182,
-  "sha256": "f826afd723e6526aa8b3793d5e78308e268eef2e6112406338fa6774d1a114b3"
+  "versionCode": 17,
+  "version": "3.3",
+  "notes": "Read open Internet Archive books right away with Read now, and keep only those you want. Borrowed books can have a shortcut on your bookshelf.",
+  "file": "ebook-reader-3.3.apk",
+  "size": 9854582,
+  "sha256": "9316cbb6d7a95770a5a3b478d6db027d0be7961a080f1fbfce629c5b28df5248"
 }
