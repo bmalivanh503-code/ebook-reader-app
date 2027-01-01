@@ -1,7 +1,7 @@
 {
-  "version": "2.12.0",
-  "notes": "Finds CBR comics in your sources, and reads comics and manga properly in the browser.",
-  "file": "ebook-gateway-2.12.0.exe",
-  "sha256": "7ee2a2955bc855ee164745646b52eabb204e77428b631c60f8d63937b4fd32c8",
-  "signature": "N7vnMMBhJnXS+0QQE/Ujg2J/5Lg/zcse+oEqJMVEdTqxcrOb9pTaW3h74zwuuFcjYOV4qs3BVDAhwn1eKgxumcyt7p4FW/xyNvvc3x+Y4LSM39yxeX/e3NePLrw+TJhYOm0xb4hTleyejGKuvuUwLA/694XRF4rxZO37WUOsw5wpoAPY24T/J2jHCmGL3khXO/XCPNNY4NW9CPG7WUjfdTY3qthbtuHhxZC29MmiAl3QUOLKydETsUtCPbgrm8WdftQALwzdlits3Q/1ucjCpQBytb+0yE313GN6Yqd4Eg7ti9evICEK868ixrkFwCnzavjTEpcxJkBLFaMmUAcFnw=="
+  "version": "2.13.0",
+  "notes": "Comics and manga in Search: browse well-known ones, search for only comics, and borrow them.",
+  "file": "ebook-gateway-2.13.0.exe",
+  "sha256": "6525efe96104830abe5fc195ee63883e776b1d90460eedba7c0f6f356caec8d4",
+  "signature": "mbl/3389WfC9aDXczyO6L0GCWWDMh4Dhm1zCbSfwCi6Q/eXqQuBdgyrJgr3kOKCCj1VkbhIZvZw8VblYDf+jeRYrJyJ7d2yABu+B9jrbsl4GbNxxXw4XJTddZQSlCmqNLdQZjXMoj679pMfZ8Oe/EwjL9bmGjiHaBtVimDVy5zRBKnH9aNULyjG7OZp4ZjrR7EmE7zVOlC2t2K6kvTPU7pPgBfUPH5zrWqACTjE/56J/BgshFJfVNnRNk/7Sc3nRjVIRtFe2kTyc2y8WDiGKvpy4Kcx7Z1OfSY4O1XDrwDatZB5XqkjxrdoQm8vPytJq5S8FuaVDgpALCPEy+6RrMA=="
 }
