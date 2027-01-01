@@ -1,7 +1,7 @@
 {
-  "version": "2.8.1",
-  "notes": "Asks Open Library more slowly, and leaves it alone for a while when it stops answering.",
-  "file": "ebook-gateway-2.8.1.exe",
-  "sha256": "9e63a4aa673120aa530391c2432fd1bb30f51450472bb0193cbd992c89b2805a",
-  "signature": "XYLfi7U5hjbV8RNWp0ehPMRWDAWGdBQUS0P6soN0vLbVAnRf5qsSRlxMl/Ka4gN4/UunKTnhgW85GSAQK9fpio3nXkR+TOeLwxAeBCKGPuPGOtsYVnCJnFQdMRXH0+Zp1YtfG+MbpqzmoFbHynOsso88R911usGqxr3VB2cFEvvC5DVvGic5I3l8bztcr8QdcAUubI8MIAWH+c0kq0VSxgElL6Bgignv6IC8NnNMrV6JyThjLz7SQc4Ys1e2C/7igZpM/c3efL0N4a2G2JXxV/WkH3BZhNsQN3pp+jK/PfKowMi80OHygKXX3VEVK6uv/DesfWyXZJWBYfBAGoYOXg=="
+  "version": "2.9.0",
+  "notes": "Shows newer books that the Internet Archive leaves open, says when it only lends one, and finds more of its files.",
+  "file": "ebook-gateway-2.9.0.exe",
+  "sha256": "a0f02855859cb733f1918b34eacbb661acf2266f528518dc068b8a7797551ff4",
+  "signature": "VNZ78HbA9ALTsgtv1hJQ+3xWxkcR3gbIECvFBvaOxvWYC5gbecwyOsY6KaE9y2UDvHXql98iYQ2F0Mr2wxvVwaOBrOUcvxeE5U4RhGyv9fq4/SQcsUB+4s5zY/QhRZpJGX/tomSnbb9j1zaPb0eyeKvWw5vsAAU26corGcGYv3hbL3xqYsDCjGEVXzMm5fQwwDOWH/1MAlgq4E5ZUQBHHjM+jS4NO3kdan6N8mEL2CUuIKxGkdvi2pTTDoMAX1RZ8X4KDGhAoT7T5SRaZnA9S6y/ham2GyxUov4oNj+EiLkGl5rRwCimfrAv7fZQpVHsC+VZKD7GDXejl33m1T62zA=="
 }

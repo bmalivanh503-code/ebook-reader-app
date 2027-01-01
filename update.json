@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "version": "3.1",
-  "notes": "Borrow books: a book's page links to the Internet Archive when it lends the book, and to your own library.",
-  "file": "ebook-reader-3.1.apk",
-  "size": 9850034,
-  "sha256": "6882135e52507e5802efd74f1f2c69ab9c642f38ef77ad5b34f701a06ff71b3e"
+  "versionCode": 16,
+  "version": "3.2",
+  "notes": "See everything the Internet Archive has on a book, from the book's page.",
+  "file": "ebook-reader-3.2.apk",
+  "size": 9850182,
+  "sha256": "f826afd723e6526aa8b3793d5e78308e268eef2e6112406338fa6774d1a114b3"
 }
