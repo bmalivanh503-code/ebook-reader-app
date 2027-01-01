@@ -1,7 +1,7 @@
 {
-  "version": "2.8.0",
-  "notes": "Shows which books can be borrowed, finds better matches and more free books, and searches the Internet Archive without Prowlarr.",
-  "file": "ebook-gateway-2.8.0.exe",
-  "sha256": "2d3efb5359716a88fb49bac6322230ee1dff486daae08757112a033b700fbaca",
-  "signature": "SSq45L/n1pMNESqPrLsAZ4bSwkWSajsqgy43ORE5Hi4Nz/Jnw5YJwee4xXOStzyX4EIxZSKGvrGWmne2MTrwD5nXGSJfkERJfO3RNGPtwJwSB/EjezVbtHPPyalwkZrQt2ODe92UpXFOIokg5Zpgb/3Qp9NfJQ6rJN+LpHSyh+B8h6ap7lK1A7+SEdTd3PyXqZFXfeQQZFEYlYYBbYpGYEKI26FCuYgnN6EkyKe38srIzRxWsPf+BNng9W7fvzOb4Y1h/yCvcpzZehqQ9BkiNGe9ZrP4Cb8Up8cANoiEGKH+8L5cELYMMPiJ+bce87/RI14x1wATpMDXfWxjfdsJHA=="
+  "version": "2.8.1",
+  "notes": "Asks Open Library more slowly, and leaves it alone for a while when it stops answering.",
+  "file": "ebook-gateway-2.8.1.exe",
+  "sha256": "9e63a4aa673120aa530391c2432fd1bb30f51450472bb0193cbd992c89b2805a",
+  "signature": "XYLfi7U5hjbV8RNWp0ehPMRWDAWGdBQUS0P6soN0vLbVAnRf5qsSRlxMl/Ka4gN4/UunKTnhgW85GSAQK9fpio3nXkR+TOeLwxAeBCKGPuPGOtsYVnCJnFQdMRXH0+Zp1YtfG+MbpqzmoFbHynOsso88R911usGqxr3VB2cFEvvC5DVvGic5I3l8bztcr8QdcAUubI8MIAWH+c0kq0VSxgElL6Bgignv6IC8NnNMrV6JyThjLz7SQc4Ys1e2C/7igZpM/c3efL0N4a2G2JXxV/WkH3BZhNsQN3pp+jK/PfKowMi80OHygKXX3VEVK6uv/DesfWyXZJWBYfBAGoYOXg=="
 }
