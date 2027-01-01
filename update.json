@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "version": "2.2",
-  "notes": "Connects with a link copied from a browser, and shows when it's connecting.",
-  "file": "ebook-reader-2.2.apk",
-  "size": 9651982,
-  "sha256": "c8b1fed695e3e21a74d8b6970264f5432c251257b2f55b3ddbeaaea5037c6d1c"
+  "versionCode": 14,
+  "version": "3.0",
+  "notes": "The app is now called Dogear, with a new look: your current book up front, books that open in 3D, four themes and bookmarks to choose from.",
+  "file": "ebook-reader-3.0.apk",
+  "size": 9849622,
+  "sha256": "0c6d2082117900e50df1ed6951e3fd49cf9966ede462054de768eb4df4faa5f7"
 }

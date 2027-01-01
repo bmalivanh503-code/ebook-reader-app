@@ -1,7 +1,7 @@
 {
-  "version": "2.4.0",
-  "notes": "Searches Project Gutenberg’s 78,000 free books directly, without torrents. Turn it on under Books.",
-  "file": "ebook-gateway-2.4.0.exe",
-  "sha256": "5b6e46c9a81c3ebfa7cb9d4e1e8dc0043d137651f7d07d1277099ece72e05647",
-  "signature": "pSEH1ZrwAdAbzCX4DiksQULSdz1VhnsvYx2B0DRPTRJTpeP+H6JEKWGT8R4A2Lm8Gvpmyb76R9GDIG8EMj2YEMOlvfF5himEB7o8sRKywW+NlORjgwpn3WCgq1iOWSwwmyDwLgmOs30+YuX43qRU9GE5CzMjG4jX8mailydxWLE0hFT+DHMX6lxtAMusBD/lTd/AGuU29Ej/dzioDVRQIc3Xh6i/lXol4tTlNIF7lE+GbCZyuhdAU/gglayIJDkdsWmsBoMB3klAOqE5Git+p6K8butSBP1CJRE0njTcc0nui4TEZstpWZhy48Pyq+TJ70rdevQDK1/TD/JDhyo0Bg=="
+  "version": "2.5.0",
+  "notes": "Reading in a browser has the new Dogear look.",
+  "file": "ebook-gateway-2.5.0.exe",
+  "sha256": "2325956b3ad1979ccdb77274f16a67e91632b0303c53333d0113203df8c9c463",
+  "signature": "qpnvZAAa43oICY0cVHofYLvlm1bqEmHwqd2BCoZzbkirC2pCqgUltMBrztCCLr/kPdrpAhuhQQclMwFbd6edwc03BDxG7RZBO7RD/DifE/92sv+4f3HZ+2GU8TzTM8dfF6t6G97+MJMB3+397H6XOITuzm3qweUc20yEz+eXrvYmXv7o729kxXwD1GmGFoRytwJHstUNmsn8N1Qz2zhaGKQr/9+W6ukhyT9W8sInD3xxzGE0xl565wzmrDvSgmJMj/BJA1iq1PLCMQlRF6AnXimRiMtuLvaU3A2FBfUClvCAGRCwdqBA2F6ipzaO6y4zvFMnrYwnOBriXk/6+6fgLw=="
 }
