@@ -1,7 +1,7 @@
 {
-  "version": "2.11.0",
-  "notes": "Offers Read now for every book that needs no torrent, such as those at Project Gutenberg.",
-  "file": "ebook-gateway-2.11.0.exe",
-  "sha256": "4c44398510fc07bcc7415afba31072b4499de23589bfc23f7553547833aa4e19",
-  "signature": "R8XQHdF39cogED7we+I/J8u3rsLgXi0jEalDSDDGLog3mMSm8lEEHfSf7pARZIQ+vMEe2srgjryrSnEKET4khQRKV5ROZt56EULTf5dhaMYE+9VJDpTk1ZRepn3sCXmwh46jY5Y3ANjwyd24IuK52G4pFfs4S9Whpo4cuS2UWTwve07m/hpLa2wWgzZzNANfx0DyTywI2x5yWu1wb8nHA9OpbO+rCeDQIpPVLpjJt6Ubja9QDbAV1oUM2djjUloM0jK4EqJM2PmN2rFNOCSMBSMA+YyY64CsF7kwdEbxHIKt6TJbGBvNsOJ75trX+9NHEec/TFQF0SVYYe3JJrprXQ=="
+  "version": "2.12.0",
+  "notes": "Finds CBR comics in your sources, and reads comics and manga properly in the browser.",
+  "file": "ebook-gateway-2.12.0.exe",
+  "sha256": "7ee2a2955bc855ee164745646b52eabb204e77428b631c60f8d63937b4fd32c8",
+  "signature": "N7vnMMBhJnXS+0QQE/Ujg2J/5Lg/zcse+oEqJMVEdTqxcrOb9pTaW3h74zwuuFcjYOV4qs3BVDAhwn1eKgxumcyt7p4FW/xyNvvc3x+Y4LSM39yxeX/e3NePLrw+TJhYOm0xb4hTleyejGKuvuUwLA/694XRF4rxZO37WUOsw5wpoAPY24T/J2jHCmGL3khXO/XCPNNY4NW9CPG7WUjfdTY3qthbtuHhxZC29MmiAl3QUOLKydETsUtCPbgrm8WdftQALwzdlits3Q/1ucjCpQBytb+0yE313GN6Yqd4Eg7ti9evICEK868ixrkFwCnzavjTEpcxJkBLFaMmUAcFnw=="
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "version": "3.4",
-  "notes": "Read now works for every book that needs no torrent, such as those at Project Gutenberg and on your own server.",
-  "file": "ebook-reader-3.4.apk",
-  "size": 9854602,
-  "sha256": "b69664ba097ed754ef7f645f959fd986160dd6fb5559b932949a6b37d99ece07"
+  "versionCode": 19,
+  "version": "3.5",
+  "notes": "Comics and manga: right to left, two pages side by side, scrolling for webtoons, a page overview, and CBR files.",
+  "file": "ebook-reader-3.5.apk",
+  "size": 10054750,
+  "sha256": "4c9e9badf297a698ea2763379e8b34d785c1fc0eca67fcbc043b95a4085ec124"
 }
