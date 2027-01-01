@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "version": "3.3",
-  "notes": "Read open Internet Archive books right away with Read now, and keep only those you want. Borrowed books can have a shortcut on your bookshelf.",
-  "file": "ebook-reader-3.3.apk",
-  "size": 9854582,
-  "sha256": "9316cbb6d7a95770a5a3b478d6db027d0be7961a080f1fbfce629c5b28df5248"
+  "versionCode": 18,
+  "version": "3.4",
+  "notes": "Read now works for every book that needs no torrent, such as those at Project Gutenberg and on your own server.",
+  "file": "ebook-reader-3.4.apk",
+  "size": 9854602,
+  "sha256": "b69664ba097ed754ef7f645f959fd986160dd6fb5559b932949a6b37d99ece07"
 }

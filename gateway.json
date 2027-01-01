@@ -1,7 +1,7 @@
 {
-  "version": "2.10.0",
-  "notes": "Passes open Internet Archive books straight to the app for its new Read now button.",
-  "file": "ebook-gateway-2.10.0.exe",
-  "sha256": "0ebb8044ba1156503c5fd6df5130d6aa8a0ff5004106768198d58aedaee41590",
-  "signature": "jxY8LtYeac4VA2s5XvbTNZILdZU9+WBnCCZJO5ZivcyyaCQFnXezbYNvpIcqzSVPwjCLV/0dSctxjTpHHaHF3ykN5pye5VGIM4wgyh1HLdSr0kp/nIfeN3ji67aHWhfeFWvHIeMp3pXuRw9HPE4n3qbn3QjlxP8dFDB220T9kje8zwOhyDhSKxLNh/PEfghAsQhQdg894/RXocWxvtUR30ibcvf7Ub6kir6KNZyK6wxoWg1JyA8zaaBuf4V/7wQ5Q9R9BGe40W3r/qmEWOtIt29Vcb9kkMIaSVY+9wkNiR9pbxHsVk7Ylmqi7tuDIbWxC0c+ym2kd1qkW26GExeHxw=="
+  "version": "2.11.0",
+  "notes": "Offers Read now for every book that needs no torrent, such as those at Project Gutenberg.",
+  "file": "ebook-gateway-2.11.0.exe",
+  "sha256": "4c44398510fc07bcc7415afba31072b4499de23589bfc23f7553547833aa4e19",
+  "signature": "R8XQHdF39cogED7we+I/J8u3rsLgXi0jEalDSDDGLog3mMSm8lEEHfSf7pARZIQ+vMEe2srgjryrSnEKET4khQRKV5ROZt56EULTf5dhaMYE+9VJDpTk1ZRepn3sCXmwh46jY5Y3ANjwyd24IuK52G4pFfs4S9Whpo4cuS2UWTwve07m/hpLa2wWgzZzNANfx0DyTywI2x5yWu1wb8nHA9OpbO+rCeDQIpPVLpjJt6Ubja9QDbAV1oUM2djjUloM0jK4EqJM2PmN2rFNOCSMBSMA+YyY64CsF7kwdEbxHIKt6TJbGBvNsOJ75trX+9NHEec/TFQF0SVYYe3JJrprXQ=="
 }
