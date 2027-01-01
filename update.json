@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "version": "3.6",
-  "notes": "Comics and manga in Search: browse well-known ones, search for only comics, and borrow them.",
-  "file": "ebook-reader-3.6.apk",
-  "size": 10056122,
-  "sha256": "35e3e0a464379a7ba89d65d71cb48eb3cab12c5a2d448fc926fbd6f5d125d83b"
+  "versionCode": 21,
+  "version": "3.7",
+  "notes": "Your own comics come first under Comics and manga.",
+  "file": "ebook-reader-3.7.apk",
+  "size": 10056262,
+  "sha256": "56fa1a67bd05556b2f4c21cefca13d95787d6c68f9395079d1e59200aef97c8c"
 }
