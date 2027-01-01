@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
-  "notes": "Options you can change yourself, under Settings or in a file. Searches Internet Archive directly, for more free copies sooner.",
-  "file": "ebook-gateway-2.3.0.exe",
-  "sha256": "d4a545f3bae23b7f49717e70812bab14dc786f755122139fab117bb7bbc8dfc7",
-  "signature": "oMIZ9ob+DAbtm19wjb1hEXu2jIpCRLt4mTJXhBXi2aDod3DXYcv+9IGSCfbsZNEaJxGmzPl9KxeiDVGZCIUReuHd8p9ttt61gM1MT1grAxGRdTDgvb3UQaA0DUmdU7ROt+6SzQD6ikdQxw/6iATes8efMJBorvR1rsTxuMgTj7lrzS3jfjndhhibsGAE5WnDxp13rEnA0YCShR7JL4wz6HuqGLULB7EPPz7spLptXhNrYSP5Z0bnVWeCIaoLF3YETXMfNx3gXGmitQ9PIWbl+S+o2t3BfvsjgX39UW/O+9y0drqf+cpGoOV2z8NRKb9ryQFokTjoG0ia44kPcQxnYg=="
+  "version": "2.4.0",
+  "notes": "Searches Project Gutenberg’s 78,000 free books directly, without torrents. Turn it on under Books.",
+  "file": "ebook-gateway-2.4.0.exe",
+  "sha256": "5b6e46c9a81c3ebfa7cb9d4e1e8dc0043d137651f7d07d1277099ece72e05647",
+  "signature": "pSEH1ZrwAdAbzCX4DiksQULSdz1VhnsvYx2B0DRPTRJTpeP+H6JEKWGT8R4A2Lm8Gvpmyb76R9GDIG8EMj2YEMOlvfF5himEB7o8sRKywW+NlORjgwpn3WCgq1iOWSwwmyDwLgmOs30+YuX43qRU9GE5CzMjG4jX8mailydxWLE0hFT+DHMX6lxtAMusBD/lTd/AGuU29Ej/dzioDVRQIc3Xh6i/lXol4tTlNIF7lE+GbCZyuhdAU/gglayIJDkdsWmsBoMB3klAOqE5Git+p6K8butSBP1CJRE0njTcc0nui4TEZstpWZhy48Pyq+TJ70rdevQDK1/TD/JDhyo0Bg=="
 }
