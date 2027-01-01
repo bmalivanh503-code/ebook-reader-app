@@ -1,7 +1,7 @@
 {
-  "version": "2.5.0",
-  "notes": "Reading in a browser has the new Dogear look.",
-  "file": "ebook-gateway-2.5.0.exe",
-  "sha256": "2325956b3ad1979ccdb77274f16a67e91632b0303c53333d0113203df8c9c463",
-  "signature": "qpnvZAAa43oICY0cVHofYLvlm1bqEmHwqd2BCoZzbkirC2pCqgUltMBrztCCLr/kPdrpAhuhQQclMwFbd6edwc03BDxG7RZBO7RD/DifE/92sv+4f3HZ+2GU8TzTM8dfF6t6G97+MJMB3+397H6XOITuzm3qweUc20yEz+eXrvYmXv7o729kxXwD1GmGFoRytwJHstUNmsn8N1Qz2zhaGKQr/9+W6ukhyT9W8sInD3xxzGE0xl565wzmrDvSgmJMj/BJA1iq1PLCMQlRF6AnXimRiMtuLvaU3A2FBfUClvCAGRCwdqBA2F6ipzaO6y4zvFMnrYwnOBriXk/6+6fgLw=="
+  "version": "2.8.0",
+  "notes": "Shows which books can be borrowed, finds better matches and more free books, and searches the Internet Archive without Prowlarr.",
+  "file": "ebook-gateway-2.8.0.exe",
+  "sha256": "2d3efb5359716a88fb49bac6322230ee1dff486daae08757112a033b700fbaca",
+  "signature": "SSq45L/n1pMNESqPrLsAZ4bSwkWSajsqgy43ORE5Hi4Nz/Jnw5YJwee4xXOStzyX4EIxZSKGvrGWmne2MTrwD5nXGSJfkERJfO3RNGPtwJwSB/EjezVbtHPPyalwkZrQt2ODe92UpXFOIokg5Zpgb/3Qp9NfJQ6rJN+LpHSyh+B8h6ap7lK1A7+SEdTd3PyXqZFXfeQQZFEYlYYBbYpGYEKI26FCuYgnN6EkyKe38srIzRxWsPf+BNng9W7fvzOb4Y1h/yCvcpzZehqQ9BkiNGe9ZrP4Cb8Up8cANoiEGKH+8L5cELYMMPiJ+bce87/RI14x1wATpMDXfWxjfdsJHA=="
 }
