@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "version": "3.7",
-  "notes": "Your own comics come first under Comics and manga.",
-  "file": "ebook-reader-3.7.apk",
-  "size": 10056262,
-  "sha256": "56fa1a67bd05556b2f4c21cefca13d95787d6c68f9395079d1e59200aef97c8c"
+  "versionCode": 22,
+  "version": "3.8",
+  "notes": "Audiobooks: listen to your own (M4B, or folders of MP3s) and to free ones from LibriVox, with chapters, speed, a sleep timer, lock-screen controls and downloads. Update the gateway too.",
+  "file": "ebook-reader-3.8.apk",
+  "size": 16802664,
+  "sha256": "99467239f5ae6ea4885b1dd32cf703156865b9345e10ee3d7abf3f1ff53cd318"
 }

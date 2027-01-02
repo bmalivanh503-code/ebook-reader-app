@@ -1,7 +1,7 @@
 {
-  "version": "2.14.0",
-  "notes": "Your own comics come first under Comics and manga, PDFs in a Comics or Manga folder too.",
-  "file": "ebook-gateway-2.14.0.exe",
-  "sha256": "8ee7bbf236b09977023629aa24208a29978fbf2f434b72b848cb49e053481b35",
-  "signature": "GASNbwDf9xr7rQBK7K9fdMgDfyPbErFLkfDwSvlJo1PeHCaxQ4L7O82Qh7Tz1CcQn1NX2FbqLPqABlNXcB0QduBizSLltWXAkHI1MPzj97Lky5Xv4uTYlO3CjBfIQjsCfXw++0ng2kpNdp56OVJkDq3L24RlQ77OtJZMIW9vw1VHBn1UxRiaqLlBPWIpmUM/s/48YG5WDBCqrojmBNbAmjQXrbGfHHq/hkkM1fRiGdNm5BK8mO7ulRxdl4wXFjB6tJNFq6RcVloCagctFQwT94nvVcpi960hsU/sYb399Hh0t3iG8L1KViTMXKHmLOQKizRDkYXuFx8lzB1xsCcYng=="
+  "version": "2.15.0",
+  "notes": "Audiobooks: lists your own M4B files and folders of MP3s, and free ones from LibriVox, and plays them in the browser too. Needs app 3.8 on your phone.",
+  "file": "ebook-gateway-2.15.0.exe",
+  "sha256": "44980c37a75127a3f55a18ff1a08989b9d718d90701e820918e659d0939929e1",
+  "signature": "ZxC/Cq6S5t9kLsu6yfIZC4XzQXTRmDa6DqG4L7+/f5cVcNdhntSnDjMFS7M3cBTwqY/l6vUj4TIqRKSaT0kkGC1Y1dVwyklokE7FYul7zPzd/w70SRl2An8kcWe/PoSK5gqC6Di6gf+KkjC1eQuVNkr8AHXMA9u61LwBGXFiEPvMDtIaiT/Jp/jfAnmG0Cn2OrwjUsDdkakhJqGo7XMYDxLbDPPwwj+pBH3pEAdtaaX2iXYP/H9hawbC12HQ1fjmKx4FR2GibSVa9NzhNYSR5iUERogChOIXyqv2qsNmIDiuboTIjetypotiZzqAfS8ZTig/70LvWPax4By42UlI+Q=="
 }
