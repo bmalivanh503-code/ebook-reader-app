@@ -1,7 +1,7 @@
 {
-  "version": "2.15.0",
-  "notes": "Audiobooks: lists your own M4B files and folders of MP3s, and free ones from LibriVox, and plays them in the browser too. Needs app 3.8 on your phone.",
-  "file": "ebook-gateway-2.15.0.exe",
-  "sha256": "44980c37a75127a3f55a18ff1a08989b9d718d90701e820918e659d0939929e1",
-  "signature": "ZxC/Cq6S5t9kLsu6yfIZC4XzQXTRmDa6DqG4L7+/f5cVcNdhntSnDjMFS7M3cBTwqY/l6vUj4TIqRKSaT0kkGC1Y1dVwyklokE7FYul7zPzd/w70SRl2An8kcWe/PoSK5gqC6Di6gf+KkjC1eQuVNkr8AHXMA9u61LwBGXFiEPvMDtIaiT/Jp/jfAnmG0Cn2OrwjUsDdkakhJqGo7XMYDxLbDPPwwj+pBH3pEAdtaaX2iXYP/H9hawbC12HQ1fjmKx4FR2GibSVa9NzhNYSR5iUERogChOIXyqv2qsNmIDiuboTIjetypotiZzqAfS8ZTig/70LvWPax4By42UlI+Q=="
+  "version": "2.16.0",
+  "notes": "New books and audiobooks show up sooner: folders and qBittorrent are checked when you open Search or press Refresh in the app, and every 5 minutes.",
+  "file": "ebook-gateway-2.16.0.exe",
+  "sha256": "845e19c09af0301d143ceafa2ca7eafe0c013de35818ffcf80e6063d8f8a0bb3",
+  "signature": "B6vaVZbUEh/RhO8r+Wo88lem2H1s2l1Y6w4Lw/IDcaSWM3peMU3t0J3TM1m6Z0Ty2mZ+MryXtHVmALTEvhjZTNF/iLsgoT2WAX7N8BRneeCfTl6PSbUOjJSyn9kUpUP9B0EzRRyp+mU0MKL9ICpzBW5SoEFPQVwyD+AQJLlMwkg8k+fXHcVqSe/jfaHkOVIc9yku5U3lU++ULnL+SgGIt9CwhIqCZZaSLxRcOQ6T6wMNfTmb3OdQAzUz2QNcpJyFaa06nVuL2haB0NhbAUZzA4xN/+WVggbzsAoMBW9w/XGCcbQvVNaIf+XDO0+nfzifynIRvTiqWCJ8X59sssObBA=="
 }
